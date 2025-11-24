@@ -1,0 +1,17 @@
+[project]
+name = "realm"
+version = "0.1.0"
+description = "Recurrent Autoregressive Linear Model for Next-Basket Recommendation"
+readme = "README.md"
+authors = [
+    { name = "matospiso", email = "masp430@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "sansa>=1.1.0",
+    "tqdm>=4.67.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
