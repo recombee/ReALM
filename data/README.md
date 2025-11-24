@@ -1,0 +1,1 @@
+The [example notebook](../example.ipynb) assumes `ta_feng_all_months_merged.csv.zip` downloaded from https://www.kaggle.com/datasets/chiranjivdas09/ta-feng-grocery-dataset?resource=download is stored in this directory.
